@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDC Parallel Face Enhancer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <main class="glass-container">
+        <header>
+            <h1>Parallel Face Enhancer</h1>
+            <p>Powered by MPI, OpenMP & OpenCV</p>
+        </header>
+
+        <div class="app-layout">
+            <aside class="controls-panel">
+                <div class="upload-section" id="uploadBox">
+                    <input type="file" id="imageInput" accept="image/jpeg,image/png" hidden>
+                    <button class="upload-btn" onclick="document.getElementById('imageInput').click()">
+                        Upload Image
+                    </button>
+                    <p class="file-name" id="fileName">No file selected</p>
+                </div>
+
+                <div class="sliders-section">
+                    <div class="slider-group">
+                        <label>Brightness</label>
+                        <input type="range" id="brightness" min="0" max="100" value="30">
+                        <span id="brightVal">30</span>
+                    </div>
+                    <div class="slider-group">
+                        <label>Background Blur</label>
+                        <input type="range" id="blur" min="3" max="151" step="2" value="25">
+                        <span id="blurVal">25</span>
+                    </div>
+                    <div class="slider-group">
+                        <label>Face Sharpening</label>
+                        <input type="range" id="sharpen" min="0" max="20" value="5">
+                        <span id="sharpVal">5</span>
+                    </div>
+                </div>
+
+                <button id="enhanceBtn" class="action-btn" disabled>Enhance in Parallel</button>
+            </aside>
+
+            <section class="preview-panel">
+                <div class="image-box">
+                    <h3>Original</h3>
+                    <div class="img-wrapper">
+                        <img id="origImg"
+                            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23ffffff00' width='100' height='100'/></svg>"
+                            alt="Original">
+                    </div>
+                </div>
+                <div class="image-box">
+                    <h3>Enhanced Result</h3>
+                    <div class="img-wrapper">
+                        <div class="loader" id="loader" style="display: none;"></div>
+                        <img id="resultImg"
+                            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23ffffff00' width='100' height='100'/></svg>"
+                            alt="Result">
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

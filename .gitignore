@@ -1,3 +1,30 @@
+<<<<<<< HEAD
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.pdb
+
+# Build results
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.log
+
+# CUDA specific
+*.cubin
+*.ptx
+*.fatbin
+*.safetynet
+
+# Others
+*.DS_Store
+
+FaceEnhancerCuda/WebGUI/uploads/
+=======
 # Prerequisites
 *.d
 
@@ -39,3 +66,4 @@
 
 # debug information files
 *.dwo
+>>>>>>> 6a439f913e992faede0925e762cecfa0f5b43e14

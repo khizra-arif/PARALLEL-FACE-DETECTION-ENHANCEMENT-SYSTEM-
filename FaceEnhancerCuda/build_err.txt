@@ -1,0 +1,82 @@
+MSBuild version 18.4.0+6e61e96ac for .NET Framework
+Build started 4/4/2026 2:18:28 PM.
+
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\FaceEnhancerCuda.lastbuildstate".
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1) is building "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1:2) on node 1 (CudaCleanCore target(s)).
+CudaCleanCore:
+  Deleting file "FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu1798752544.deps".
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaCleanCore target(s)).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Touching "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\unsuccessfulbuild".
+AddCudaCompileDeps:
+  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\cl.exe /E /nologo /showIncludes /TP /D__CUDACC__ /D__CUDACC_VER_MAJOR__=13 /D__CUDACC_VER_MINOR__=2 /DWIN32 /DWIN64 /D_DEBUG /D_CONSOLE /D_MBCS /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /IC:\opencv\opencv\build\include /I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" /IC:\opencv\opencv\build\include /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\x64" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I. /FIcuda_runtime.h /c "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu" 
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1) is building "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1:3) on node 1 (CudaBuildCore target(s)).
+CudaBuildCore:
+  Compiling CUDA source file FaceEnhancerPDC.cu...
+  cmd.exe /C "C:\Users\Khizra Arif\AppData\Local\Temp\tmp88df9af4524641cb8858daef4af70bfa.cmd"
+  "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu"
+  
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu" 
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  BestOf2NearestMatcher : public FeaturesMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(149): error : identifier "faceCascade" is undefined [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+            if (!faceCascade.load("haarcascade_frontalface_default.xml")) {
+                 ^
+  
+  1 error detected in the compilation of "C:/Users/Khizra Arif/source/repos/FaceEnhancerCuda/FaceEnhancerCuda/FaceEnhancerPDC.cu".
+  FaceEnhancerPDC.cu
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\BuildCustomizations\CUDA 13.2.targets(803,9): error MSB3721: The command ""C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu"" exited with code 2. [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaBuildCore target(s)) -- FAILED.
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target(s)) -- FAILED.
+
+Build FAILED.
+
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target) (1) ->
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaBuildCore target) (1:3) ->
+(CudaBuildCore target) -> 
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+
+
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target) (1) ->
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaBuildCore target) (1:3) ->
+(CudaBuildCore target) -> 
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(149): error : identifier "faceCascade" is undefined [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\BuildCustomizations\CUDA 13.2.targets(803,9): error MSB3721: The command ""C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu"" exited with code 2. [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+
+    6 Warning(s)
+    2 Error(s)
+
+Time Elapsed 00:00:07.47

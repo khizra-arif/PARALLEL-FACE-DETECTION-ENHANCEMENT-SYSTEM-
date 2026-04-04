@@ -1,0 +1,157 @@
+MSBuild version 18.4.0+6e61e96ac for .NET Framework
+Build started 4/4/2026 1:28:45 PM.
+
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\FaceEnhancerCuda.lastbuildstate".
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1) is building "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1:2) on node 1 (CudaCleanCore target(s)).
+CudaCleanCore:
+  Deleting file "FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu1798752544.deps".
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaCleanCore target(s)).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Touching "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\unsuccessfulbuild".
+AddCudaCompileDeps:
+  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\cl.exe /E /nologo /showIncludes /TP /D__CUDACC__ /D__CUDACC_VER_MAJOR__=13 /D__CUDACC_VER_MINOR__=2 /DWIN32 /DWIN64 /D_DEBUG /D_CONSOLE /D_MBCS /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /IC:\opencv\opencv\build\include /I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" /IC:\opencv\opencv\build\include /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\x64" /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I. /FIcuda_runtime.h /c "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu" 
+Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1) is building "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (1:3) on node 1 (CudaBuildCore target(s)).
+CudaBuildCore:
+  Compiling CUDA source file FaceEnhancerCuda\FaceEnhancerPDC.cu...
+  cmd.exe /C "C:\Users\Khizra Arif\AppData\Local\Temp\tmpe149df0018654c2cbac26418a00d7385.cmd"
+  "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu"
+  
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\bin\nvcc.exe" -gencode=arch=compute_86,code=\"sm_86,compute_86\" -gencode=arch=compute_75,code=\"sm_75,compute_75\" --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64" -x cu   -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -IC:\opencv\opencv\build\include -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" -IC:\opencv\opencv\build\include -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include"  -G   --keep-dir FaceEnhancerCuda\x64\Debug  -maxrregcount=0    --machine 64 --compile -cudart hybrid  -g  -DWIN32 -DWIN64 -D_DEBUG -D_CONSOLE -D_MBCS -Xcompiler "/EHsc /W3 /nologo /Od /FS /Zi /RTC1 /MDd " -Xcompiler "/FdFaceEnhancerCuda\x64\Debug\vc145.pdb" -o "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj" "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu" 
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  BestOf2NearestMatcher : public FeaturesMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  BestOf2NearestMatcher : public FeaturesMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  BestOf2NearestMatcher : public FeaturesMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  AffineBestOf2NearestMatcher : public BestOf2NearestMatcher
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+    class  MultiBandBlender : public Blender
+           ^
+  
+  FaceEnhancerPDC.cu
+  tmpxft_00005ea4_00000000-7_FaceEnhancerPDC.compute_75.cudafe1.cpp
+C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(61): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(178): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(179): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaBuildCore target(s)).
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\CL.exe /c /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /I"C:\Program Files (x86)\Microsoft SDKs\MPI\Include" /IC:\opencv\opencv\build\include /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\include" /ZI /JMC /nologo /W3 /WX- /diagnostics:column /Od /D WIN32 /D WIN64 /D _DEBUG /D _CONSOLE /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"FaceEnhancerCuda\x64\Debug\\" /Fd"FaceEnhancerCuda\x64\Debug\vc145.pdb" /external:W3 /Gd /TP /FC /errorReport:queue dummy.cpp
+  dummy.cpp
+Link:
+  C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\link.exe /ERRORREPORT:QUEUE /OUT:"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.exe" /INCREMENTAL /ILK:"FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.ilk" /NOLOGO /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\lib\x64" /LIBPATH:C:\opencv\opencv\build\x64\vc16\lib /LIBPATH:"C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64" /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.2\lib\x64" cudart_static.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib opencv_world4120d.lib cudart.lib msmpi.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib cudart.lib cudadevrt.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.lib" /MACHINE:X64 "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\x64\Debug\FaceEnhancerPDC.cu.obj"
+  FaceEnhancerCuda\x64\Debug\dummy.obj
+     Creating library C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.lib and object C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.exp
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  FaceEnhancerCuda.vcxproj -> C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.exe
+FinalizeBuildStatus:
+  Deleting file "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\unsuccessfulbuild".
+  Touching "FaceEnhancerCuda\x64\Debug\FaceEnhancerCuda.tlog\FaceEnhancerCuda.lastbuildstate".
+Done Building Project "C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target) (1) ->
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (CudaBuildCore target) (1:3) ->
+(CudaBuildCore target) -> 
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(182): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::BestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/matchers.hpp(236): warning #611-D: overloaded virtual function "cv::detail::FeaturesMatcher::match" is only partially overridden in class "cv::detail::AffineBestOf2NearestMatcher" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\opencv\opencv\build\include\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender" [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(61): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(178): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+  C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda\FaceEnhancerPDC.cu(179): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+
+
+"C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj" (Rebuild target) (1) ->
+(Link target) -> 
+  LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library [C:\Users\Khizra Arif\source\repos\FaceEnhancerCuda\FaceEnhancerCuda.vcxproj]
+
+    22 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:24.90
